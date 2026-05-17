@@ -1,0 +1,11 @@
+.authContainer{
+    background-image: url("https://images.unsplash.com/photo-1640340434855-6084b1f4901c");
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.bgBlure{
+    backdrop-filter: blur(10px);
+}
